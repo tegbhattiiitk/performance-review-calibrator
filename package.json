@@ -1,0 +1,11 @@
+{
+  "name": "performance-review-calibrator",
+  "version": "1.0.0",
+  "description": "Local calibration tool: compare two independent reviewer ratings against the same evidence, flag disagreement, and record a final score without erasing the originals.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

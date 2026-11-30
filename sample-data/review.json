@@ -1,0 +1,31 @@
+{
+  "employee": "Jamie Chen (fictional)",
+  "cycle": "2026 H1",
+  "reviewers": ["Manager A", "Manager B"],
+  "competencies": [
+    {
+      "id": "technical-execution",
+      "name": "Technical Execution",
+      "evidence": "Shipped the checkout redesign two weeks ahead of schedule with zero post-launch defects.",
+      "ratings": { "Manager A": 5, "Manager B": 5 }
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration",
+      "evidence": "Coordinated with design and support teams during the migration; stakeholders described communication as clear and timely.",
+      "ratings": { "Manager A": 3, "Manager B": 5 }
+    },
+    {
+      "id": "ownership",
+      "name": "Ownership",
+      "evidence": "",
+      "ratings": { "Manager A": null, "Manager B": null }
+    },
+    {
+      "id": "innovation",
+      "name": "Innovation",
+      "evidence": "Proposed and prototyped a caching layer that cut API latency by 35%.",
+      "ratings": { "Manager A": 4, "Manager B": 4 }
+    }
+  ]
+}
